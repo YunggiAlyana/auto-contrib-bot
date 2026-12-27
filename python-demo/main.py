@@ -1091,5 +1091,655 @@ def sum_multiples_218(values: list[int]) -> int:
     return sum(v for v in values if v % 218 == 0)
 
 
+def sum_multiples_219(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 219."""
+    return sum(v for v in values if v % 219 == 0)
+
+
+def sum_multiples_220(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 220."""
+    return sum(v for v in values if v % 220 == 0)
+
+
+def sum_multiples_221(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 221."""
+    return sum(v for v in values if v % 221 == 0)
+
+
+def sum_multiples_222(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 222."""
+    return sum(v for v in values if v % 222 == 0)
+
+
+def sum_multiples_223(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 223."""
+    return sum(v for v in values if v % 223 == 0)
+
+
+def sum_multiples_224(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 224."""
+    return sum(v for v in values if v % 224 == 0)
+
+
+def sum_multiples_225(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 225."""
+    return sum(v for v in values if v % 225 == 0)
+
+
+def sum_multiples_226(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 226."""
+    return sum(v for v in values if v % 226 == 0)
+
+
+def sum_multiples_227(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 227."""
+    return sum(v for v in values if v % 227 == 0)
+
+
+def sum_multiples_228(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 228."""
+    return sum(v for v in values if v % 228 == 0)
+
+
+def sum_multiples_229(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 229."""
+    return sum(v for v in values if v % 229 == 0)
+
+
+def sum_multiples_230(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 230."""
+    return sum(v for v in values if v % 230 == 0)
+
+
+def sum_multiples_231(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 231."""
+    return sum(v for v in values if v % 231 == 0)
+
+
+def sum_multiples_232(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 232."""
+    return sum(v for v in values if v % 232 == 0)
+
+
+def sum_multiples_233(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 233."""
+    return sum(v for v in values if v % 233 == 0)
+
+
+def sum_multiples_234(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 234."""
+    return sum(v for v in values if v % 234 == 0)
+
+
+def sum_multiples_235(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 235."""
+    return sum(v for v in values if v % 235 == 0)
+
+
+def sum_multiples_236(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 236."""
+    return sum(v for v in values if v % 236 == 0)
+
+
+def sum_multiples_237(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 237."""
+    return sum(v for v in values if v % 237 == 0)
+
+
+def sum_multiples_238(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 238."""
+    return sum(v for v in values if v % 238 == 0)
+
+
+def sum_multiples_239(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 239."""
+    return sum(v for v in values if v % 239 == 0)
+
+
+def sum_multiples_240(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 240."""
+    return sum(v for v in values if v % 240 == 0)
+
+
+def sum_multiples_241(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 241."""
+    return sum(v for v in values if v % 241 == 0)
+
+
+def sum_multiples_242(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 242."""
+    return sum(v for v in values if v % 242 == 0)
+
+
+def sum_multiples_243(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 243."""
+    return sum(v for v in values if v % 243 == 0)
+
+
+def sum_multiples_244(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 244."""
+    return sum(v for v in values if v % 244 == 0)
+
+
+def sum_multiples_245(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 245."""
+    return sum(v for v in values if v % 245 == 0)
+
+
+def sum_multiples_246(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 246."""
+    return sum(v for v in values if v % 246 == 0)
+
+
+def sum_multiples_247(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 247."""
+    return sum(v for v in values if v % 247 == 0)
+
+
+def sum_multiples_248(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 248."""
+    return sum(v for v in values if v % 248 == 0)
+
+
+def sum_multiples_249(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 249."""
+    return sum(v for v in values if v % 249 == 0)
+
+
+def sum_multiples_250(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 250."""
+    return sum(v for v in values if v % 250 == 0)
+
+
+def sum_multiples_251(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 251."""
+    return sum(v for v in values if v % 251 == 0)
+
+
+def sum_multiples_252(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 252."""
+    return sum(v for v in values if v % 252 == 0)
+
+
+def sum_multiples_253(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 253."""
+    return sum(v for v in values if v % 253 == 0)
+
+
+def sum_multiples_254(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 254."""
+    return sum(v for v in values if v % 254 == 0)
+
+
+def sum_multiples_255(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 255."""
+    return sum(v for v in values if v % 255 == 0)
+
+
+def sum_multiples_256(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 256."""
+    return sum(v for v in values if v % 256 == 0)
+
+
+def sum_multiples_257(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 257."""
+    return sum(v for v in values if v % 257 == 0)
+
+
+def sum_multiples_258(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 258."""
+    return sum(v for v in values if v % 258 == 0)
+
+
+def sum_multiples_259(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 259."""
+    return sum(v for v in values if v % 259 == 0)
+
+
+def sum_multiples_260(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 260."""
+    return sum(v for v in values if v % 260 == 0)
+
+
+def sum_multiples_261(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 261."""
+    return sum(v for v in values if v % 261 == 0)
+
+
+def sum_multiples_262(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 262."""
+    return sum(v for v in values if v % 262 == 0)
+
+
+def sum_multiples_263(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 263."""
+    return sum(v for v in values if v % 263 == 0)
+
+
+def sum_multiples_264(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 264."""
+    return sum(v for v in values if v % 264 == 0)
+
+
+def sum_multiples_265(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 265."""
+    return sum(v for v in values if v % 265 == 0)
+
+
+def sum_multiples_266(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 266."""
+    return sum(v for v in values if v % 266 == 0)
+
+
+def sum_multiples_267(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 267."""
+    return sum(v for v in values if v % 267 == 0)
+
+
+def sum_multiples_268(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 268."""
+    return sum(v for v in values if v % 268 == 0)
+
+
+def sum_multiples_269(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 269."""
+    return sum(v for v in values if v % 269 == 0)
+
+
+def sum_multiples_270(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 270."""
+    return sum(v for v in values if v % 270 == 0)
+
+
+def sum_multiples_271(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 271."""
+    return sum(v for v in values if v % 271 == 0)
+
+
+def sum_multiples_272(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 272."""
+    return sum(v for v in values if v % 272 == 0)
+
+
+def sum_multiples_273(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 273."""
+    return sum(v for v in values if v % 273 == 0)
+
+
+def sum_multiples_274(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 274."""
+    return sum(v for v in values if v % 274 == 0)
+
+
+def sum_multiples_275(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 275."""
+    return sum(v for v in values if v % 275 == 0)
+
+
+def sum_multiples_276(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 276."""
+    return sum(v for v in values if v % 276 == 0)
+
+
+def sum_multiples_277(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 277."""
+    return sum(v for v in values if v % 277 == 0)
+
+
+def sum_multiples_278(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 278."""
+    return sum(v for v in values if v % 278 == 0)
+
+
+def sum_multiples_279(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 279."""
+    return sum(v for v in values if v % 279 == 0)
+
+
+def sum_multiples_280(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 280."""
+    return sum(v for v in values if v % 280 == 0)
+
+
+def sum_multiples_281(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 281."""
+    return sum(v for v in values if v % 281 == 0)
+
+
+def sum_multiples_282(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 282."""
+    return sum(v for v in values if v % 282 == 0)
+
+
+def sum_multiples_283(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 283."""
+    return sum(v for v in values if v % 283 == 0)
+
+
+def sum_multiples_284(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 284."""
+    return sum(v for v in values if v % 284 == 0)
+
+
+def sum_multiples_285(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 285."""
+    return sum(v for v in values if v % 285 == 0)
+
+
+def sum_multiples_286(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 286."""
+    return sum(v for v in values if v % 286 == 0)
+
+
+def sum_multiples_287(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 287."""
+    return sum(v for v in values if v % 287 == 0)
+
+
+def sum_multiples_288(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 288."""
+    return sum(v for v in values if v % 288 == 0)
+
+
+def sum_multiples_289(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 289."""
+    return sum(v for v in values if v % 289 == 0)
+
+
+def sum_multiples_290(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 290."""
+    return sum(v for v in values if v % 290 == 0)
+
+
+def sum_multiples_291(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 291."""
+    return sum(v for v in values if v % 291 == 0)
+
+
+def sum_multiples_292(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 292."""
+    return sum(v for v in values if v % 292 == 0)
+
+
+def sum_multiples_293(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 293."""
+    return sum(v for v in values if v % 293 == 0)
+
+
+def sum_multiples_294(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 294."""
+    return sum(v for v in values if v % 294 == 0)
+
+
+def sum_multiples_295(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 295."""
+    return sum(v for v in values if v % 295 == 0)
+
+
+def sum_multiples_296(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 296."""
+    return sum(v for v in values if v % 296 == 0)
+
+
+def sum_multiples_297(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 297."""
+    return sum(v for v in values if v % 297 == 0)
+
+
+def sum_multiples_298(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 298."""
+    return sum(v for v in values if v % 298 == 0)
+
+
+def sum_multiples_299(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 299."""
+    return sum(v for v in values if v % 299 == 0)
+
+
+def sum_multiples_300(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 300."""
+    return sum(v for v in values if v % 300 == 0)
+
+
+def sum_multiples_301(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 301."""
+    return sum(v for v in values if v % 301 == 0)
+
+
+def sum_multiples_302(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 302."""
+    return sum(v for v in values if v % 302 == 0)
+
+
+def sum_multiples_303(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 303."""
+    return sum(v for v in values if v % 303 == 0)
+
+
+def sum_multiples_304(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 304."""
+    return sum(v for v in values if v % 304 == 0)
+
+
+def sum_multiples_305(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 305."""
+    return sum(v for v in values if v % 305 == 0)
+
+
+def sum_multiples_306(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 306."""
+    return sum(v for v in values if v % 306 == 0)
+
+
+def sum_multiples_307(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 307."""
+    return sum(v for v in values if v % 307 == 0)
+
+
+def sum_multiples_308(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 308."""
+    return sum(v for v in values if v % 308 == 0)
+
+
+def sum_multiples_309(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 309."""
+    return sum(v for v in values if v % 309 == 0)
+
+
+def sum_multiples_310(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 310."""
+    return sum(v for v in values if v % 310 == 0)
+
+
+def sum_multiples_311(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 311."""
+    return sum(v for v in values if v % 311 == 0)
+
+
+def sum_multiples_312(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 312."""
+    return sum(v for v in values if v % 312 == 0)
+
+
+def sum_multiples_313(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 313."""
+    return sum(v for v in values if v % 313 == 0)
+
+
+def sum_multiples_314(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 314."""
+    return sum(v for v in values if v % 314 == 0)
+
+
+def sum_multiples_315(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 315."""
+    return sum(v for v in values if v % 315 == 0)
+
+
+def sum_multiples_316(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 316."""
+    return sum(v for v in values if v % 316 == 0)
+
+
+def sum_multiples_317(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 317."""
+    return sum(v for v in values if v % 317 == 0)
+
+
+def sum_multiples_318(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 318."""
+    return sum(v for v in values if v % 318 == 0)
+
+
+def sum_multiples_319(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 319."""
+    return sum(v for v in values if v % 319 == 0)
+
+
+def sum_multiples_320(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 320."""
+    return sum(v for v in values if v % 320 == 0)
+
+
+def sum_multiples_321(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 321."""
+    return sum(v for v in values if v % 321 == 0)
+
+
+def sum_multiples_322(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 322."""
+    return sum(v for v in values if v % 322 == 0)
+
+
+def sum_multiples_323(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 323."""
+    return sum(v for v in values if v % 323 == 0)
+
+
+def sum_multiples_324(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 324."""
+    return sum(v for v in values if v % 324 == 0)
+
+
+def sum_multiples_325(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 325."""
+    return sum(v for v in values if v % 325 == 0)
+
+
+def sum_multiples_326(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 326."""
+    return sum(v for v in values if v % 326 == 0)
+
+
+def sum_multiples_327(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 327."""
+    return sum(v for v in values if v % 327 == 0)
+
+
+def sum_multiples_328(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 328."""
+    return sum(v for v in values if v % 328 == 0)
+
+
+def sum_multiples_329(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 329."""
+    return sum(v for v in values if v % 329 == 0)
+
+
+def sum_multiples_330(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 330."""
+    return sum(v for v in values if v % 330 == 0)
+
+
+def sum_multiples_331(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 331."""
+    return sum(v for v in values if v % 331 == 0)
+
+
+def sum_multiples_332(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 332."""
+    return sum(v for v in values if v % 332 == 0)
+
+
+def sum_multiples_333(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 333."""
+    return sum(v for v in values if v % 333 == 0)
+
+
+def sum_multiples_334(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 334."""
+    return sum(v for v in values if v % 334 == 0)
+
+
+def sum_multiples_335(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 335."""
+    return sum(v for v in values if v % 335 == 0)
+
+
+def sum_multiples_336(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 336."""
+    return sum(v for v in values if v % 336 == 0)
+
+
+def sum_multiples_337(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 337."""
+    return sum(v for v in values if v % 337 == 0)
+
+
+def sum_multiples_338(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 338."""
+    return sum(v for v in values if v % 338 == 0)
+
+
+def sum_multiples_339(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 339."""
+    return sum(v for v in values if v % 339 == 0)
+
+
+def sum_multiples_340(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 340."""
+    return sum(v for v in values if v % 340 == 0)
+
+
+def sum_multiples_341(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 341."""
+    return sum(v for v in values if v % 341 == 0)
+
+
+def sum_multiples_342(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 342."""
+    return sum(v for v in values if v % 342 == 0)
+
+
+def sum_multiples_343(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 343."""
+    return sum(v for v in values if v % 343 == 0)
+
+
+def sum_multiples_344(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 344."""
+    return sum(v for v in values if v % 344 == 0)
+
+
+def sum_multiples_345(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 345."""
+    return sum(v for v in values if v % 345 == 0)
+
+
+def sum_multiples_346(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 346."""
+    return sum(v for v in values if v % 346 == 0)
+
+
+def sum_multiples_347(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 347."""
+    return sum(v for v in values if v % 347 == 0)
+
+
+def sum_multiples_348(values: list[int]) -> int:
+    """Menjumlahkan kelipatan 348."""
+    return sum(v for v in values if v % 348 == 0)
+
+
 if __name__ == "__main__":
     print(sum_multiples_1(list(range(1, 1001))))

@@ -1818,6 +1818,1568 @@ func sumMultiples165(values []int) int {
 	return total
 }
 
+// sumMultiples166 menjumlahkan kelipatan 166.
+func sumMultiples166(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%166 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples167 menjumlahkan kelipatan 167.
+func sumMultiples167(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%167 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples168 menjumlahkan kelipatan 168.
+func sumMultiples168(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%168 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples169 menjumlahkan kelipatan 169.
+func sumMultiples169(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%169 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples170 menjumlahkan kelipatan 170.
+func sumMultiples170(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%170 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples171 menjumlahkan kelipatan 171.
+func sumMultiples171(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%171 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples172 menjumlahkan kelipatan 172.
+func sumMultiples172(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%172 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples173 menjumlahkan kelipatan 173.
+func sumMultiples173(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%173 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples174 menjumlahkan kelipatan 174.
+func sumMultiples174(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%174 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples175 menjumlahkan kelipatan 175.
+func sumMultiples175(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%175 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples176 menjumlahkan kelipatan 176.
+func sumMultiples176(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%176 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples177 menjumlahkan kelipatan 177.
+func sumMultiples177(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%177 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples178 menjumlahkan kelipatan 178.
+func sumMultiples178(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%178 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples179 menjumlahkan kelipatan 179.
+func sumMultiples179(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%179 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples180 menjumlahkan kelipatan 180.
+func sumMultiples180(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%180 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples181 menjumlahkan kelipatan 181.
+func sumMultiples181(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%181 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples182 menjumlahkan kelipatan 182.
+func sumMultiples182(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%182 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples183 menjumlahkan kelipatan 183.
+func sumMultiples183(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%183 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples184 menjumlahkan kelipatan 184.
+func sumMultiples184(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%184 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples185 menjumlahkan kelipatan 185.
+func sumMultiples185(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%185 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples186 menjumlahkan kelipatan 186.
+func sumMultiples186(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%186 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples187 menjumlahkan kelipatan 187.
+func sumMultiples187(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%187 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples188 menjumlahkan kelipatan 188.
+func sumMultiples188(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%188 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples189 menjumlahkan kelipatan 189.
+func sumMultiples189(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%189 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples190 menjumlahkan kelipatan 190.
+func sumMultiples190(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%190 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples191 menjumlahkan kelipatan 191.
+func sumMultiples191(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%191 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples192 menjumlahkan kelipatan 192.
+func sumMultiples192(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%192 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples193 menjumlahkan kelipatan 193.
+func sumMultiples193(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%193 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples194 menjumlahkan kelipatan 194.
+func sumMultiples194(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%194 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples195 menjumlahkan kelipatan 195.
+func sumMultiples195(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%195 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples196 menjumlahkan kelipatan 196.
+func sumMultiples196(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%196 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples197 menjumlahkan kelipatan 197.
+func sumMultiples197(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%197 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples198 menjumlahkan kelipatan 198.
+func sumMultiples198(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%198 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples199 menjumlahkan kelipatan 199.
+func sumMultiples199(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%199 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples200 menjumlahkan kelipatan 200.
+func sumMultiples200(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%200 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples201 menjumlahkan kelipatan 201.
+func sumMultiples201(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%201 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples202 menjumlahkan kelipatan 202.
+func sumMultiples202(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%202 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples203 menjumlahkan kelipatan 203.
+func sumMultiples203(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%203 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples204 menjumlahkan kelipatan 204.
+func sumMultiples204(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%204 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples205 menjumlahkan kelipatan 205.
+func sumMultiples205(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%205 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples206 menjumlahkan kelipatan 206.
+func sumMultiples206(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%206 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples207 menjumlahkan kelipatan 207.
+func sumMultiples207(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%207 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples208 menjumlahkan kelipatan 208.
+func sumMultiples208(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%208 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples209 menjumlahkan kelipatan 209.
+func sumMultiples209(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%209 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples210 menjumlahkan kelipatan 210.
+func sumMultiples210(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%210 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples211 menjumlahkan kelipatan 211.
+func sumMultiples211(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%211 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples212 menjumlahkan kelipatan 212.
+func sumMultiples212(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%212 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples213 menjumlahkan kelipatan 213.
+func sumMultiples213(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%213 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples214 menjumlahkan kelipatan 214.
+func sumMultiples214(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%214 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples215 menjumlahkan kelipatan 215.
+func sumMultiples215(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%215 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples216 menjumlahkan kelipatan 216.
+func sumMultiples216(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%216 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples217 menjumlahkan kelipatan 217.
+func sumMultiples217(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%217 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples218 menjumlahkan kelipatan 218.
+func sumMultiples218(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%218 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples219 menjumlahkan kelipatan 219.
+func sumMultiples219(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%219 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples220 menjumlahkan kelipatan 220.
+func sumMultiples220(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%220 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples221 menjumlahkan kelipatan 221.
+func sumMultiples221(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%221 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples222 menjumlahkan kelipatan 222.
+func sumMultiples222(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%222 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples223 menjumlahkan kelipatan 223.
+func sumMultiples223(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%223 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples224 menjumlahkan kelipatan 224.
+func sumMultiples224(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%224 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples225 menjumlahkan kelipatan 225.
+func sumMultiples225(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%225 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples226 menjumlahkan kelipatan 226.
+func sumMultiples226(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%226 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples227 menjumlahkan kelipatan 227.
+func sumMultiples227(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%227 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples228 menjumlahkan kelipatan 228.
+func sumMultiples228(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%228 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples229 menjumlahkan kelipatan 229.
+func sumMultiples229(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%229 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples230 menjumlahkan kelipatan 230.
+func sumMultiples230(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%230 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples231 menjumlahkan kelipatan 231.
+func sumMultiples231(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%231 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples232 menjumlahkan kelipatan 232.
+func sumMultiples232(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%232 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples233 menjumlahkan kelipatan 233.
+func sumMultiples233(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%233 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples234 menjumlahkan kelipatan 234.
+func sumMultiples234(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%234 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples235 menjumlahkan kelipatan 235.
+func sumMultiples235(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%235 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples236 menjumlahkan kelipatan 236.
+func sumMultiples236(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%236 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples237 menjumlahkan kelipatan 237.
+func sumMultiples237(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%237 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples238 menjumlahkan kelipatan 238.
+func sumMultiples238(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%238 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples239 menjumlahkan kelipatan 239.
+func sumMultiples239(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%239 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples240 menjumlahkan kelipatan 240.
+func sumMultiples240(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%240 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples241 menjumlahkan kelipatan 241.
+func sumMultiples241(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%241 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples242 menjumlahkan kelipatan 242.
+func sumMultiples242(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%242 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples243 menjumlahkan kelipatan 243.
+func sumMultiples243(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%243 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples244 menjumlahkan kelipatan 244.
+func sumMultiples244(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%244 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples245 menjumlahkan kelipatan 245.
+func sumMultiples245(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%245 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples246 menjumlahkan kelipatan 246.
+func sumMultiples246(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%246 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples247 menjumlahkan kelipatan 247.
+func sumMultiples247(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%247 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples248 menjumlahkan kelipatan 248.
+func sumMultiples248(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%248 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples249 menjumlahkan kelipatan 249.
+func sumMultiples249(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%249 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples250 menjumlahkan kelipatan 250.
+func sumMultiples250(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%250 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples251 menjumlahkan kelipatan 251.
+func sumMultiples251(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%251 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples252 menjumlahkan kelipatan 252.
+func sumMultiples252(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%252 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples253 menjumlahkan kelipatan 253.
+func sumMultiples253(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%253 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples254 menjumlahkan kelipatan 254.
+func sumMultiples254(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%254 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples255 menjumlahkan kelipatan 255.
+func sumMultiples255(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%255 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples256 menjumlahkan kelipatan 256.
+func sumMultiples256(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%256 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples257 menjumlahkan kelipatan 257.
+func sumMultiples257(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%257 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples258 menjumlahkan kelipatan 258.
+func sumMultiples258(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%258 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples259 menjumlahkan kelipatan 259.
+func sumMultiples259(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%259 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples260 menjumlahkan kelipatan 260.
+func sumMultiples260(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%260 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples261 menjumlahkan kelipatan 261.
+func sumMultiples261(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%261 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples262 menjumlahkan kelipatan 262.
+func sumMultiples262(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%262 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples263 menjumlahkan kelipatan 263.
+func sumMultiples263(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%263 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples264 menjumlahkan kelipatan 264.
+func sumMultiples264(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%264 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples265 menjumlahkan kelipatan 265.
+func sumMultiples265(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%265 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples266 menjumlahkan kelipatan 266.
+func sumMultiples266(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%266 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples267 menjumlahkan kelipatan 267.
+func sumMultiples267(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%267 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples268 menjumlahkan kelipatan 268.
+func sumMultiples268(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%268 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples269 menjumlahkan kelipatan 269.
+func sumMultiples269(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%269 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples270 menjumlahkan kelipatan 270.
+func sumMultiples270(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%270 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples271 menjumlahkan kelipatan 271.
+func sumMultiples271(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%271 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples272 menjumlahkan kelipatan 272.
+func sumMultiples272(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%272 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples273 menjumlahkan kelipatan 273.
+func sumMultiples273(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%273 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples274 menjumlahkan kelipatan 274.
+func sumMultiples274(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%274 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples275 menjumlahkan kelipatan 275.
+func sumMultiples275(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%275 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples276 menjumlahkan kelipatan 276.
+func sumMultiples276(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%276 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples277 menjumlahkan kelipatan 277.
+func sumMultiples277(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%277 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples278 menjumlahkan kelipatan 278.
+func sumMultiples278(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%278 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples279 menjumlahkan kelipatan 279.
+func sumMultiples279(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%279 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples280 menjumlahkan kelipatan 280.
+func sumMultiples280(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%280 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples281 menjumlahkan kelipatan 281.
+func sumMultiples281(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%281 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples282 menjumlahkan kelipatan 282.
+func sumMultiples282(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%282 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples283 menjumlahkan kelipatan 283.
+func sumMultiples283(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%283 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples284 menjumlahkan kelipatan 284.
+func sumMultiples284(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%284 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples285 menjumlahkan kelipatan 285.
+func sumMultiples285(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%285 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples286 menjumlahkan kelipatan 286.
+func sumMultiples286(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%286 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples287 menjumlahkan kelipatan 287.
+func sumMultiples287(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%287 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples288 menjumlahkan kelipatan 288.
+func sumMultiples288(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%288 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples289 menjumlahkan kelipatan 289.
+func sumMultiples289(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%289 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples290 menjumlahkan kelipatan 290.
+func sumMultiples290(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%290 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples291 menjumlahkan kelipatan 291.
+func sumMultiples291(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%291 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples292 menjumlahkan kelipatan 292.
+func sumMultiples292(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%292 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples293 menjumlahkan kelipatan 293.
+func sumMultiples293(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%293 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples294 menjumlahkan kelipatan 294.
+func sumMultiples294(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%294 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples295 menjumlahkan kelipatan 295.
+func sumMultiples295(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%295 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples296 menjumlahkan kelipatan 296.
+func sumMultiples296(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%296 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples297 menjumlahkan kelipatan 297.
+func sumMultiples297(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%297 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples298 menjumlahkan kelipatan 298.
+func sumMultiples298(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%298 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples299 menjumlahkan kelipatan 299.
+func sumMultiples299(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%299 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples300 menjumlahkan kelipatan 300.
+func sumMultiples300(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%300 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples301 menjumlahkan kelipatan 301.
+func sumMultiples301(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%301 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples302 menjumlahkan kelipatan 302.
+func sumMultiples302(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%302 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples303 menjumlahkan kelipatan 303.
+func sumMultiples303(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%303 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples304 menjumlahkan kelipatan 304.
+func sumMultiples304(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%304 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples305 menjumlahkan kelipatan 305.
+func sumMultiples305(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%305 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples306 menjumlahkan kelipatan 306.
+func sumMultiples306(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%306 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
+// sumMultiples307 menjumlahkan kelipatan 307.
+func sumMultiples307(values []int) int {
+	total := 0
+	for _, v := range values {
+		if v%307 == 0 {
+			total += v
+		}
+	}
+	return total
+}
+
 func main() {
 	fmt.Println(sumMultiples1([]int{1, 2, 3}))
 }

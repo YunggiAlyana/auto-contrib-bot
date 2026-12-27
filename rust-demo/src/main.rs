@@ -1530,6 +1530,1680 @@ pub fn sum_multiples_170(values: &[u64]) -> u64 {
         .fold(0u64, |acc, v| acc.saturating_add(v))
 }
 
+/// Menjumlahkan nilai kelipatan 171 di dalam slice.
+pub fn sum_multiples_171(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 171 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 172 di dalam slice.
+pub fn sum_multiples_172(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 172 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 173 di dalam slice.
+pub fn sum_multiples_173(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 173 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 174 di dalam slice.
+pub fn sum_multiples_174(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 174 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 175 di dalam slice.
+pub fn sum_multiples_175(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 175 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 176 di dalam slice.
+pub fn sum_multiples_176(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 176 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 177 di dalam slice.
+pub fn sum_multiples_177(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 177 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 178 di dalam slice.
+pub fn sum_multiples_178(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 178 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 179 di dalam slice.
+pub fn sum_multiples_179(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 179 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 180 di dalam slice.
+pub fn sum_multiples_180(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 180 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 181 di dalam slice.
+pub fn sum_multiples_181(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 181 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 182 di dalam slice.
+pub fn sum_multiples_182(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 182 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 183 di dalam slice.
+pub fn sum_multiples_183(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 183 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 184 di dalam slice.
+pub fn sum_multiples_184(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 184 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 185 di dalam slice.
+pub fn sum_multiples_185(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 185 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 186 di dalam slice.
+pub fn sum_multiples_186(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 186 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 187 di dalam slice.
+pub fn sum_multiples_187(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 187 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 188 di dalam slice.
+pub fn sum_multiples_188(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 188 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 189 di dalam slice.
+pub fn sum_multiples_189(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 189 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 190 di dalam slice.
+pub fn sum_multiples_190(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 190 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 191 di dalam slice.
+pub fn sum_multiples_191(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 191 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 192 di dalam slice.
+pub fn sum_multiples_192(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 192 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 193 di dalam slice.
+pub fn sum_multiples_193(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 193 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 194 di dalam slice.
+pub fn sum_multiples_194(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 194 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 195 di dalam slice.
+pub fn sum_multiples_195(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 195 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 196 di dalam slice.
+pub fn sum_multiples_196(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 196 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 197 di dalam slice.
+pub fn sum_multiples_197(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 197 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 198 di dalam slice.
+pub fn sum_multiples_198(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 198 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 199 di dalam slice.
+pub fn sum_multiples_199(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 199 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 200 di dalam slice.
+pub fn sum_multiples_200(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 200 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 201 di dalam slice.
+pub fn sum_multiples_201(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 201 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 202 di dalam slice.
+pub fn sum_multiples_202(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 202 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 203 di dalam slice.
+pub fn sum_multiples_203(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 203 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 204 di dalam slice.
+pub fn sum_multiples_204(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 204 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 205 di dalam slice.
+pub fn sum_multiples_205(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 205 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 206 di dalam slice.
+pub fn sum_multiples_206(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 206 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 207 di dalam slice.
+pub fn sum_multiples_207(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 207 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 208 di dalam slice.
+pub fn sum_multiples_208(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 208 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 209 di dalam slice.
+pub fn sum_multiples_209(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 209 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 210 di dalam slice.
+pub fn sum_multiples_210(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 210 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 211 di dalam slice.
+pub fn sum_multiples_211(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 211 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 212 di dalam slice.
+pub fn sum_multiples_212(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 212 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 213 di dalam slice.
+pub fn sum_multiples_213(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 213 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 214 di dalam slice.
+pub fn sum_multiples_214(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 214 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 215 di dalam slice.
+pub fn sum_multiples_215(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 215 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 216 di dalam slice.
+pub fn sum_multiples_216(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 216 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 217 di dalam slice.
+pub fn sum_multiples_217(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 217 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 218 di dalam slice.
+pub fn sum_multiples_218(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 218 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 219 di dalam slice.
+pub fn sum_multiples_219(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 219 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 220 di dalam slice.
+pub fn sum_multiples_220(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 220 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 221 di dalam slice.
+pub fn sum_multiples_221(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 221 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 222 di dalam slice.
+pub fn sum_multiples_222(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 222 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 223 di dalam slice.
+pub fn sum_multiples_223(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 223 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 224 di dalam slice.
+pub fn sum_multiples_224(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 224 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 225 di dalam slice.
+pub fn sum_multiples_225(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 225 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 226 di dalam slice.
+pub fn sum_multiples_226(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 226 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 227 di dalam slice.
+pub fn sum_multiples_227(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 227 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 228 di dalam slice.
+pub fn sum_multiples_228(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 228 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 229 di dalam slice.
+pub fn sum_multiples_229(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 229 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 230 di dalam slice.
+pub fn sum_multiples_230(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 230 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 231 di dalam slice.
+pub fn sum_multiples_231(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 231 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 232 di dalam slice.
+pub fn sum_multiples_232(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 232 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 233 di dalam slice.
+pub fn sum_multiples_233(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 233 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 234 di dalam slice.
+pub fn sum_multiples_234(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 234 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 235 di dalam slice.
+pub fn sum_multiples_235(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 235 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 236 di dalam slice.
+pub fn sum_multiples_236(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 236 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 237 di dalam slice.
+pub fn sum_multiples_237(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 237 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 238 di dalam slice.
+pub fn sum_multiples_238(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 238 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 239 di dalam slice.
+pub fn sum_multiples_239(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 239 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 240 di dalam slice.
+pub fn sum_multiples_240(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 240 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 241 di dalam slice.
+pub fn sum_multiples_241(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 241 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 242 di dalam slice.
+pub fn sum_multiples_242(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 242 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 243 di dalam slice.
+pub fn sum_multiples_243(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 243 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 244 di dalam slice.
+pub fn sum_multiples_244(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 244 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 245 di dalam slice.
+pub fn sum_multiples_245(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 245 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 246 di dalam slice.
+pub fn sum_multiples_246(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 246 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 247 di dalam slice.
+pub fn sum_multiples_247(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 247 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 248 di dalam slice.
+pub fn sum_multiples_248(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 248 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 249 di dalam slice.
+pub fn sum_multiples_249(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 249 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 250 di dalam slice.
+pub fn sum_multiples_250(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 250 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 251 di dalam slice.
+pub fn sum_multiples_251(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 251 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 252 di dalam slice.
+pub fn sum_multiples_252(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 252 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 253 di dalam slice.
+pub fn sum_multiples_253(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 253 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 254 di dalam slice.
+pub fn sum_multiples_254(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 254 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 255 di dalam slice.
+pub fn sum_multiples_255(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 255 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 256 di dalam slice.
+pub fn sum_multiples_256(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 256 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 257 di dalam slice.
+pub fn sum_multiples_257(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 257 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 258 di dalam slice.
+pub fn sum_multiples_258(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 258 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 259 di dalam slice.
+pub fn sum_multiples_259(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 259 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 260 di dalam slice.
+pub fn sum_multiples_260(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 260 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 261 di dalam slice.
+pub fn sum_multiples_261(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 261 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 262 di dalam slice.
+pub fn sum_multiples_262(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 262 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 263 di dalam slice.
+pub fn sum_multiples_263(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 263 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 264 di dalam slice.
+pub fn sum_multiples_264(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 264 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 265 di dalam slice.
+pub fn sum_multiples_265(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 265 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 266 di dalam slice.
+pub fn sum_multiples_266(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 266 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 267 di dalam slice.
+pub fn sum_multiples_267(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 267 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 268 di dalam slice.
+pub fn sum_multiples_268(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 268 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 269 di dalam slice.
+pub fn sum_multiples_269(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 269 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 270 di dalam slice.
+pub fn sum_multiples_270(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 270 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 271 di dalam slice.
+pub fn sum_multiples_271(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 271 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 272 di dalam slice.
+pub fn sum_multiples_272(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 272 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 273 di dalam slice.
+pub fn sum_multiples_273(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 273 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 274 di dalam slice.
+pub fn sum_multiples_274(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 274 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 275 di dalam slice.
+pub fn sum_multiples_275(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 275 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 276 di dalam slice.
+pub fn sum_multiples_276(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 276 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 277 di dalam slice.
+pub fn sum_multiples_277(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 277 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 278 di dalam slice.
+pub fn sum_multiples_278(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 278 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 279 di dalam slice.
+pub fn sum_multiples_279(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 279 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 280 di dalam slice.
+pub fn sum_multiples_280(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 280 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 281 di dalam slice.
+pub fn sum_multiples_281(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 281 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 282 di dalam slice.
+pub fn sum_multiples_282(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 282 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 283 di dalam slice.
+pub fn sum_multiples_283(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 283 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 284 di dalam slice.
+pub fn sum_multiples_284(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 284 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 285 di dalam slice.
+pub fn sum_multiples_285(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 285 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 286 di dalam slice.
+pub fn sum_multiples_286(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 286 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 287 di dalam slice.
+pub fn sum_multiples_287(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 287 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 288 di dalam slice.
+pub fn sum_multiples_288(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 288 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 289 di dalam slice.
+pub fn sum_multiples_289(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 289 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 290 di dalam slice.
+pub fn sum_multiples_290(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 290 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 291 di dalam slice.
+pub fn sum_multiples_291(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 291 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 292 di dalam slice.
+pub fn sum_multiples_292(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 292 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 293 di dalam slice.
+pub fn sum_multiples_293(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 293 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 294 di dalam slice.
+pub fn sum_multiples_294(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 294 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 295 di dalam slice.
+pub fn sum_multiples_295(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 295 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 296 di dalam slice.
+pub fn sum_multiples_296(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 296 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 297 di dalam slice.
+pub fn sum_multiples_297(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 297 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 298 di dalam slice.
+pub fn sum_multiples_298(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 298 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 299 di dalam slice.
+pub fn sum_multiples_299(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 299 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 300 di dalam slice.
+pub fn sum_multiples_300(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 300 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 301 di dalam slice.
+pub fn sum_multiples_301(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 301 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 302 di dalam slice.
+pub fn sum_multiples_302(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 302 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 303 di dalam slice.
+pub fn sum_multiples_303(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 303 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 304 di dalam slice.
+pub fn sum_multiples_304(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 304 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 305 di dalam slice.
+pub fn sum_multiples_305(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 305 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 306 di dalam slice.
+pub fn sum_multiples_306(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 306 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 307 di dalam slice.
+pub fn sum_multiples_307(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 307 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 308 di dalam slice.
+pub fn sum_multiples_308(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 308 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 309 di dalam slice.
+pub fn sum_multiples_309(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 309 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 310 di dalam slice.
+pub fn sum_multiples_310(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 310 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 311 di dalam slice.
+pub fn sum_multiples_311(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 311 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 312 di dalam slice.
+pub fn sum_multiples_312(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 312 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 313 di dalam slice.
+pub fn sum_multiples_313(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 313 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 314 di dalam slice.
+pub fn sum_multiples_314(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 314 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 315 di dalam slice.
+pub fn sum_multiples_315(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 315 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 316 di dalam slice.
+pub fn sum_multiples_316(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 316 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 317 di dalam slice.
+pub fn sum_multiples_317(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 317 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 318 di dalam slice.
+pub fn sum_multiples_318(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 318 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 319 di dalam slice.
+pub fn sum_multiples_319(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 319 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 320 di dalam slice.
+pub fn sum_multiples_320(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 320 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 321 di dalam slice.
+pub fn sum_multiples_321(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 321 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 322 di dalam slice.
+pub fn sum_multiples_322(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 322 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 323 di dalam slice.
+pub fn sum_multiples_323(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 323 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 324 di dalam slice.
+pub fn sum_multiples_324(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 324 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 325 di dalam slice.
+pub fn sum_multiples_325(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 325 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 326 di dalam slice.
+pub fn sum_multiples_326(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 326 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 327 di dalam slice.
+pub fn sum_multiples_327(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 327 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 328 di dalam slice.
+pub fn sum_multiples_328(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 328 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 329 di dalam slice.
+pub fn sum_multiples_329(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 329 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 330 di dalam slice.
+pub fn sum_multiples_330(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 330 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 331 di dalam slice.
+pub fn sum_multiples_331(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 331 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 332 di dalam slice.
+pub fn sum_multiples_332(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 332 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 333 di dalam slice.
+pub fn sum_multiples_333(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 333 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 334 di dalam slice.
+pub fn sum_multiples_334(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 334 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 335 di dalam slice.
+pub fn sum_multiples_335(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 335 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 336 di dalam slice.
+pub fn sum_multiples_336(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 336 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 337 di dalam slice.
+pub fn sum_multiples_337(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 337 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 338 di dalam slice.
+pub fn sum_multiples_338(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 338 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 339 di dalam slice.
+pub fn sum_multiples_339(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 339 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 340 di dalam slice.
+pub fn sum_multiples_340(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 340 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 341 di dalam slice.
+pub fn sum_multiples_341(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 341 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 342 di dalam slice.
+pub fn sum_multiples_342(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 342 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 343 di dalam slice.
+pub fn sum_multiples_343(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 343 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 344 di dalam slice.
+pub fn sum_multiples_344(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 344 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 345 di dalam slice.
+pub fn sum_multiples_345(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 345 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 346 di dalam slice.
+pub fn sum_multiples_346(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 346 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 347 di dalam slice.
+pub fn sum_multiples_347(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 347 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 348 di dalam slice.
+pub fn sum_multiples_348(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 348 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 349 di dalam slice.
+pub fn sum_multiples_349(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 349 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 350 di dalam slice.
+pub fn sum_multiples_350(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 350 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 351 di dalam slice.
+pub fn sum_multiples_351(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 351 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 352 di dalam slice.
+pub fn sum_multiples_352(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 352 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 353 di dalam slice.
+pub fn sum_multiples_353(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 353 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 354 di dalam slice.
+pub fn sum_multiples_354(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 354 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 355 di dalam slice.
+pub fn sum_multiples_355(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 355 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
+/// Menjumlahkan nilai kelipatan 356 di dalam slice.
+pub fn sum_multiples_356(values: &[u64]) -> u64 {
+    values
+        .iter()
+        .copied()
+        .filter(|v| v % 356 == 0)
+        .fold(0u64, |acc, v| acc.saturating_add(v))
+}
+
 fn main() {
     let data: Vec<u64> = (1..=1000).collect();
     let mut total = 0u64;
@@ -1703,5 +3377,191 @@ fn main() {
     total = total.saturating_add(sum_multiples_168(&data));
     total = total.saturating_add(sum_multiples_169(&data));
     total = total.saturating_add(sum_multiples_170(&data));
+    total = total.saturating_add(sum_multiples_171(&data));
+    total = total.saturating_add(sum_multiples_172(&data));
+    total = total.saturating_add(sum_multiples_173(&data));
+    total = total.saturating_add(sum_multiples_174(&data));
+    total = total.saturating_add(sum_multiples_175(&data));
+    total = total.saturating_add(sum_multiples_176(&data));
+    total = total.saturating_add(sum_multiples_177(&data));
+    total = total.saturating_add(sum_multiples_178(&data));
+    total = total.saturating_add(sum_multiples_179(&data));
+    total = total.saturating_add(sum_multiples_180(&data));
+    total = total.saturating_add(sum_multiples_181(&data));
+    total = total.saturating_add(sum_multiples_182(&data));
+    total = total.saturating_add(sum_multiples_183(&data));
+    total = total.saturating_add(sum_multiples_184(&data));
+    total = total.saturating_add(sum_multiples_185(&data));
+    total = total.saturating_add(sum_multiples_186(&data));
+    total = total.saturating_add(sum_multiples_187(&data));
+    total = total.saturating_add(sum_multiples_188(&data));
+    total = total.saturating_add(sum_multiples_189(&data));
+    total = total.saturating_add(sum_multiples_190(&data));
+    total = total.saturating_add(sum_multiples_191(&data));
+    total = total.saturating_add(sum_multiples_192(&data));
+    total = total.saturating_add(sum_multiples_193(&data));
+    total = total.saturating_add(sum_multiples_194(&data));
+    total = total.saturating_add(sum_multiples_195(&data));
+    total = total.saturating_add(sum_multiples_196(&data));
+    total = total.saturating_add(sum_multiples_197(&data));
+    total = total.saturating_add(sum_multiples_198(&data));
+    total = total.saturating_add(sum_multiples_199(&data));
+    total = total.saturating_add(sum_multiples_200(&data));
+    total = total.saturating_add(sum_multiples_201(&data));
+    total = total.saturating_add(sum_multiples_202(&data));
+    total = total.saturating_add(sum_multiples_203(&data));
+    total = total.saturating_add(sum_multiples_204(&data));
+    total = total.saturating_add(sum_multiples_205(&data));
+    total = total.saturating_add(sum_multiples_206(&data));
+    total = total.saturating_add(sum_multiples_207(&data));
+    total = total.saturating_add(sum_multiples_208(&data));
+    total = total.saturating_add(sum_multiples_209(&data));
+    total = total.saturating_add(sum_multiples_210(&data));
+    total = total.saturating_add(sum_multiples_211(&data));
+    total = total.saturating_add(sum_multiples_212(&data));
+    total = total.saturating_add(sum_multiples_213(&data));
+    total = total.saturating_add(sum_multiples_214(&data));
+    total = total.saturating_add(sum_multiples_215(&data));
+    total = total.saturating_add(sum_multiples_216(&data));
+    total = total.saturating_add(sum_multiples_217(&data));
+    total = total.saturating_add(sum_multiples_218(&data));
+    total = total.saturating_add(sum_multiples_219(&data));
+    total = total.saturating_add(sum_multiples_220(&data));
+    total = total.saturating_add(sum_multiples_221(&data));
+    total = total.saturating_add(sum_multiples_222(&data));
+    total = total.saturating_add(sum_multiples_223(&data));
+    total = total.saturating_add(sum_multiples_224(&data));
+    total = total.saturating_add(sum_multiples_225(&data));
+    total = total.saturating_add(sum_multiples_226(&data));
+    total = total.saturating_add(sum_multiples_227(&data));
+    total = total.saturating_add(sum_multiples_228(&data));
+    total = total.saturating_add(sum_multiples_229(&data));
+    total = total.saturating_add(sum_multiples_230(&data));
+    total = total.saturating_add(sum_multiples_231(&data));
+    total = total.saturating_add(sum_multiples_232(&data));
+    total = total.saturating_add(sum_multiples_233(&data));
+    total = total.saturating_add(sum_multiples_234(&data));
+    total = total.saturating_add(sum_multiples_235(&data));
+    total = total.saturating_add(sum_multiples_236(&data));
+    total = total.saturating_add(sum_multiples_237(&data));
+    total = total.saturating_add(sum_multiples_238(&data));
+    total = total.saturating_add(sum_multiples_239(&data));
+    total = total.saturating_add(sum_multiples_240(&data));
+    total = total.saturating_add(sum_multiples_241(&data));
+    total = total.saturating_add(sum_multiples_242(&data));
+    total = total.saturating_add(sum_multiples_243(&data));
+    total = total.saturating_add(sum_multiples_244(&data));
+    total = total.saturating_add(sum_multiples_245(&data));
+    total = total.saturating_add(sum_multiples_246(&data));
+    total = total.saturating_add(sum_multiples_247(&data));
+    total = total.saturating_add(sum_multiples_248(&data));
+    total = total.saturating_add(sum_multiples_249(&data));
+    total = total.saturating_add(sum_multiples_250(&data));
+    total = total.saturating_add(sum_multiples_251(&data));
+    total = total.saturating_add(sum_multiples_252(&data));
+    total = total.saturating_add(sum_multiples_253(&data));
+    total = total.saturating_add(sum_multiples_254(&data));
+    total = total.saturating_add(sum_multiples_255(&data));
+    total = total.saturating_add(sum_multiples_256(&data));
+    total = total.saturating_add(sum_multiples_257(&data));
+    total = total.saturating_add(sum_multiples_258(&data));
+    total = total.saturating_add(sum_multiples_259(&data));
+    total = total.saturating_add(sum_multiples_260(&data));
+    total = total.saturating_add(sum_multiples_261(&data));
+    total = total.saturating_add(sum_multiples_262(&data));
+    total = total.saturating_add(sum_multiples_263(&data));
+    total = total.saturating_add(sum_multiples_264(&data));
+    total = total.saturating_add(sum_multiples_265(&data));
+    total = total.saturating_add(sum_multiples_266(&data));
+    total = total.saturating_add(sum_multiples_267(&data));
+    total = total.saturating_add(sum_multiples_268(&data));
+    total = total.saturating_add(sum_multiples_269(&data));
+    total = total.saturating_add(sum_multiples_270(&data));
+    total = total.saturating_add(sum_multiples_271(&data));
+    total = total.saturating_add(sum_multiples_272(&data));
+    total = total.saturating_add(sum_multiples_273(&data));
+    total = total.saturating_add(sum_multiples_274(&data));
+    total = total.saturating_add(sum_multiples_275(&data));
+    total = total.saturating_add(sum_multiples_276(&data));
+    total = total.saturating_add(sum_multiples_277(&data));
+    total = total.saturating_add(sum_multiples_278(&data));
+    total = total.saturating_add(sum_multiples_279(&data));
+    total = total.saturating_add(sum_multiples_280(&data));
+    total = total.saturating_add(sum_multiples_281(&data));
+    total = total.saturating_add(sum_multiples_282(&data));
+    total = total.saturating_add(sum_multiples_283(&data));
+    total = total.saturating_add(sum_multiples_284(&data));
+    total = total.saturating_add(sum_multiples_285(&data));
+    total = total.saturating_add(sum_multiples_286(&data));
+    total = total.saturating_add(sum_multiples_287(&data));
+    total = total.saturating_add(sum_multiples_288(&data));
+    total = total.saturating_add(sum_multiples_289(&data));
+    total = total.saturating_add(sum_multiples_290(&data));
+    total = total.saturating_add(sum_multiples_291(&data));
+    total = total.saturating_add(sum_multiples_292(&data));
+    total = total.saturating_add(sum_multiples_293(&data));
+    total = total.saturating_add(sum_multiples_294(&data));
+    total = total.saturating_add(sum_multiples_295(&data));
+    total = total.saturating_add(sum_multiples_296(&data));
+    total = total.saturating_add(sum_multiples_297(&data));
+    total = total.saturating_add(sum_multiples_298(&data));
+    total = total.saturating_add(sum_multiples_299(&data));
+    total = total.saturating_add(sum_multiples_300(&data));
+    total = total.saturating_add(sum_multiples_301(&data));
+    total = total.saturating_add(sum_multiples_302(&data));
+    total = total.saturating_add(sum_multiples_303(&data));
+    total = total.saturating_add(sum_multiples_304(&data));
+    total = total.saturating_add(sum_multiples_305(&data));
+    total = total.saturating_add(sum_multiples_306(&data));
+    total = total.saturating_add(sum_multiples_307(&data));
+    total = total.saturating_add(sum_multiples_308(&data));
+    total = total.saturating_add(sum_multiples_309(&data));
+    total = total.saturating_add(sum_multiples_310(&data));
+    total = total.saturating_add(sum_multiples_311(&data));
+    total = total.saturating_add(sum_multiples_312(&data));
+    total = total.saturating_add(sum_multiples_313(&data));
+    total = total.saturating_add(sum_multiples_314(&data));
+    total = total.saturating_add(sum_multiples_315(&data));
+    total = total.saturating_add(sum_multiples_316(&data));
+    total = total.saturating_add(sum_multiples_317(&data));
+    total = total.saturating_add(sum_multiples_318(&data));
+    total = total.saturating_add(sum_multiples_319(&data));
+    total = total.saturating_add(sum_multiples_320(&data));
+    total = total.saturating_add(sum_multiples_321(&data));
+    total = total.saturating_add(sum_multiples_322(&data));
+    total = total.saturating_add(sum_multiples_323(&data));
+    total = total.saturating_add(sum_multiples_324(&data));
+    total = total.saturating_add(sum_multiples_325(&data));
+    total = total.saturating_add(sum_multiples_326(&data));
+    total = total.saturating_add(sum_multiples_327(&data));
+    total = total.saturating_add(sum_multiples_328(&data));
+    total = total.saturating_add(sum_multiples_329(&data));
+    total = total.saturating_add(sum_multiples_330(&data));
+    total = total.saturating_add(sum_multiples_331(&data));
+    total = total.saturating_add(sum_multiples_332(&data));
+    total = total.saturating_add(sum_multiples_333(&data));
+    total = total.saturating_add(sum_multiples_334(&data));
+    total = total.saturating_add(sum_multiples_335(&data));
+    total = total.saturating_add(sum_multiples_336(&data));
+    total = total.saturating_add(sum_multiples_337(&data));
+    total = total.saturating_add(sum_multiples_338(&data));
+    total = total.saturating_add(sum_multiples_339(&data));
+    total = total.saturating_add(sum_multiples_340(&data));
+    total = total.saturating_add(sum_multiples_341(&data));
+    total = total.saturating_add(sum_multiples_342(&data));
+    total = total.saturating_add(sum_multiples_343(&data));
+    total = total.saturating_add(sum_multiples_344(&data));
+    total = total.saturating_add(sum_multiples_345(&data));
+    total = total.saturating_add(sum_multiples_346(&data));
+    total = total.saturating_add(sum_multiples_347(&data));
+    total = total.saturating_add(sum_multiples_348(&data));
+    total = total.saturating_add(sum_multiples_349(&data));
+    total = total.saturating_add(sum_multiples_350(&data));
+    total = total.saturating_add(sum_multiples_351(&data));
+    total = total.saturating_add(sum_multiples_352(&data));
+    total = total.saturating_add(sum_multiples_353(&data));
+    total = total.saturating_add(sum_multiples_354(&data));
+    total = total.saturating_add(sum_multiples_355(&data));
+    total = total.saturating_add(sum_multiples_356(&data));
     println!("{total}");
 }

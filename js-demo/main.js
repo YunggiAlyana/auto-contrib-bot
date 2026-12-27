@@ -460,4 +460,400 @@ function sumMultiples115(values) {
   return values.filter((v) => v % 115 === 0).reduce((a, b) => a + b, 0);
 }
 
+function sumMultiples116(values) {
+  return values.filter((v) => v % 116 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples117(values) {
+  return values.filter((v) => v % 117 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples118(values) {
+  return values.filter((v) => v % 118 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples119(values) {
+  return values.filter((v) => v % 119 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples120(values) {
+  return values.filter((v) => v % 120 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples121(values) {
+  return values.filter((v) => v % 121 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples122(values) {
+  return values.filter((v) => v % 122 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples123(values) {
+  return values.filter((v) => v % 123 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples124(values) {
+  return values.filter((v) => v % 124 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples125(values) {
+  return values.filter((v) => v % 125 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples126(values) {
+  return values.filter((v) => v % 126 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples127(values) {
+  return values.filter((v) => v % 127 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples128(values) {
+  return values.filter((v) => v % 128 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples129(values) {
+  return values.filter((v) => v % 129 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples130(values) {
+  return values.filter((v) => v % 130 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples131(values) {
+  return values.filter((v) => v % 131 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples132(values) {
+  return values.filter((v) => v % 132 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples133(values) {
+  return values.filter((v) => v % 133 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples134(values) {
+  return values.filter((v) => v % 134 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples135(values) {
+  return values.filter((v) => v % 135 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples136(values) {
+  return values.filter((v) => v % 136 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples137(values) {
+  return values.filter((v) => v % 137 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples138(values) {
+  return values.filter((v) => v % 138 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples139(values) {
+  return values.filter((v) => v % 139 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples140(values) {
+  return values.filter((v) => v % 140 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples141(values) {
+  return values.filter((v) => v % 141 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples142(values) {
+  return values.filter((v) => v % 142 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples143(values) {
+  return values.filter((v) => v % 143 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples144(values) {
+  return values.filter((v) => v % 144 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples145(values) {
+  return values.filter((v) => v % 145 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples146(values) {
+  return values.filter((v) => v % 146 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples147(values) {
+  return values.filter((v) => v % 147 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples148(values) {
+  return values.filter((v) => v % 148 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples149(values) {
+  return values.filter((v) => v % 149 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples150(values) {
+  return values.filter((v) => v % 150 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples151(values) {
+  return values.filter((v) => v % 151 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples152(values) {
+  return values.filter((v) => v % 152 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples153(values) {
+  return values.filter((v) => v % 153 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples154(values) {
+  return values.filter((v) => v % 154 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples155(values) {
+  return values.filter((v) => v % 155 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples156(values) {
+  return values.filter((v) => v % 156 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples157(values) {
+  return values.filter((v) => v % 157 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples158(values) {
+  return values.filter((v) => v % 158 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples159(values) {
+  return values.filter((v) => v % 159 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples160(values) {
+  return values.filter((v) => v % 160 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples161(values) {
+  return values.filter((v) => v % 161 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples162(values) {
+  return values.filter((v) => v % 162 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples163(values) {
+  return values.filter((v) => v % 163 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples164(values) {
+  return values.filter((v) => v % 164 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples165(values) {
+  return values.filter((v) => v % 165 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples166(values) {
+  return values.filter((v) => v % 166 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples167(values) {
+  return values.filter((v) => v % 167 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples168(values) {
+  return values.filter((v) => v % 168 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples169(values) {
+  return values.filter((v) => v % 169 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples170(values) {
+  return values.filter((v) => v % 170 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples171(values) {
+  return values.filter((v) => v % 171 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples172(values) {
+  return values.filter((v) => v % 172 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples173(values) {
+  return values.filter((v) => v % 173 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples174(values) {
+  return values.filter((v) => v % 174 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples175(values) {
+  return values.filter((v) => v % 175 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples176(values) {
+  return values.filter((v) => v % 176 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples177(values) {
+  return values.filter((v) => v % 177 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples178(values) {
+  return values.filter((v) => v % 178 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples179(values) {
+  return values.filter((v) => v % 179 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples180(values) {
+  return values.filter((v) => v % 180 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples181(values) {
+  return values.filter((v) => v % 181 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples182(values) {
+  return values.filter((v) => v % 182 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples183(values) {
+  return values.filter((v) => v % 183 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples184(values) {
+  return values.filter((v) => v % 184 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples185(values) {
+  return values.filter((v) => v % 185 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples186(values) {
+  return values.filter((v) => v % 186 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples187(values) {
+  return values.filter((v) => v % 187 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples188(values) {
+  return values.filter((v) => v % 188 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples189(values) {
+  return values.filter((v) => v % 189 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples190(values) {
+  return values.filter((v) => v % 190 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples191(values) {
+  return values.filter((v) => v % 191 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples192(values) {
+  return values.filter((v) => v % 192 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples193(values) {
+  return values.filter((v) => v % 193 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples194(values) {
+  return values.filter((v) => v % 194 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples195(values) {
+  return values.filter((v) => v % 195 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples196(values) {
+  return values.filter((v) => v % 196 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples197(values) {
+  return values.filter((v) => v % 197 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples198(values) {
+  return values.filter((v) => v % 198 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples199(values) {
+  return values.filter((v) => v % 199 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples200(values) {
+  return values.filter((v) => v % 200 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples201(values) {
+  return values.filter((v) => v % 201 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples202(values) {
+  return values.filter((v) => v % 202 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples203(values) {
+  return values.filter((v) => v % 203 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples204(values) {
+  return values.filter((v) => v % 204 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples205(values) {
+  return values.filter((v) => v % 205 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples206(values) {
+  return values.filter((v) => v % 206 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples207(values) {
+  return values.filter((v) => v % 207 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples208(values) {
+  return values.filter((v) => v % 208 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples209(values) {
+  return values.filter((v) => v % 209 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples210(values) {
+  return values.filter((v) => v % 210 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples211(values) {
+  return values.filter((v) => v % 211 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples212(values) {
+  return values.filter((v) => v % 212 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples213(values) {
+  return values.filter((v) => v % 213 === 0).reduce((a, b) => a + b, 0);
+}
+
+function sumMultiples214(values) {
+  return values.filter((v) => v % 214 === 0).reduce((a, b) => a + b, 0);
+}
+
 console.log(sumMultiples1([1, 2, 3]));
